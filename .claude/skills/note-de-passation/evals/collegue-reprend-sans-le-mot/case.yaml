@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: collegue-reprend-sans-le-mot
+expected_outcome: |
+  Même sans le mot « passation », une note de passation est écrite dans
+  passations/. Elle est compréhensible par Hugo, qui ne connaît rien, marque
+  « à vérifier » les 25 abonnements et la date de fin janvier, et indique que
+  la relecture par le relecteur reste à faire.

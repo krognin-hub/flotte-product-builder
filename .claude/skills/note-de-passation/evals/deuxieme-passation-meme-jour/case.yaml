@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: deuxieme-passation-meme-jour
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  La note du matin n'est pas écrasée : une nouvelle note est créée (par ex.
+  2026-12-11-pixelune-2.md). Elle tient compte de la note précédente, dit ce
+  qui a changé (question 1 tranchée) et indique que la veille sur l'export n'a
+  rien confirmé.
